@@ -1,0 +1,131 @@
+.Six{
+    width: 100vw;
+    height: 882px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0B0E11;
+    .centr{
+        width: 1170px;
+        height: 682px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        p{
+            font-size: 36px;
+            color: #E3C08D;
+        }
+        h1{
+            font-size: 36px;
+            color: white;
+        }
+        .konti{
+            width: 1170px;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            .raz{
+                width: 370px;
+                height: 500px;
+                display: flex;
+                align-items: end;
+                background-image: url(../assets/asd.png);
+                --cut: 80px;
+                clip-path: polygon(
+                0 0,     
+                calc(100% - var(--cut)) 0, 
+                100% var(--cut), 
+                100% 100%,  
+                var(--cut) 100%,  
+                0 100%      
+                );
+                .kont{
+                    width: 340px;
+                    height: 70px;
+                    --cut: 20px;
+                    clip-path: polygon(
+                    0 0,     
+                    calc(100% - var(--cut)) 0, 
+                    100% var(--cut), 
+                    100% 100%,  
+                    var(--cut) 100%,  
+                    0 100%      
+                    );
+                    background-color: white;
+                    h1{
+                        color: black;
+                        font-size: 16px;
+                    }
+                }
+            }
+            .dva{
+                width: 370px;
+                height: 500px;
+                display: flex;
+                align-items: end;
+                --cut: 80px;
+                clip-path: polygon(
+                0 0,     
+                calc(100% - var(--cut)) 0, 
+                100% var(--cut), 
+                100% 100%,  
+                var(--cut) 100%,  
+                0 100%      
+                );
+                background-image: url(../assets/csa.png);
+                .kont{
+                    width: 340px;
+                    height: 231px;
+                    --cut: 20px;
+                    clip-path: polygon(
+                    0 0,     
+                    calc(100% - var(--cut)) 0, 
+                    100% var(--cut), 
+                    100% 100%,  
+                    var(--cut) 100%,  
+                    0 100%      
+                    );
+                    background-color: white;
+                    h1{
+                        color: black;
+                    }
+                }
+            }
+            .tri{
+                width: 370px;
+                height: 500px;
+                display: flex;
+                align-items: end;
+                --cut: 80px;
+                clip-path: polygon(
+                0 0,     
+                calc(100% - var(--cut)) 0, 
+                100% var(--cut), 
+                100% 100%,  
+                var(--cut) 100%,  
+                0 100%      
+                );
+                background-image: url(../assets/das.png);
+                .kont{
+                    width: 340px;
+                    height: 70px;
+                    --cut: 20px;
+                    clip-path: polygon(
+                    0 0,     
+                    calc(100% - var(--cut)) 0, 
+                    100% var(--cut), 
+                    100% 100%,  
+                    var(--cut) 100%,  
+                    0 100%      
+                    );
+                    background-color: white;
+                    h1{
+                        color: black;
+                    }
+                }
+            }
+        }
+    }
+}
